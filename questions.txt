@@ -1,0 +1,10 @@
+What is cybersecurity?|Protection of computers and networks
+What does CPU stand for?|Central Processing Unit
+What does RAM stand for?|Random Access Memory
+What does IP stand for?|Internet Protocol
+What does DNS stand for?|Domain Name System
+What is phishing?|Online fraud using fake messages
+What is malware?|Malicious software
+What is a firewall?|Network security system
+What does HTTPS provide?|Secure communication
+Which language is commonly used for cybersecurity scripting?|Python

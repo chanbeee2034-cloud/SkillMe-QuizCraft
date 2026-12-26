@@ -1,0 +1,46 @@
+{
+    "Python": [
+        {
+            "question": "What is Python?",
+            "answer": "Programming language"
+        },
+        {
+            "question": "Which keyword defines a function?",
+            "answer": "def"
+        },
+        {
+            "question": "Which data type stores True or False?",
+            "answer": "Boolean"
+        },
+        {
+            "question": "Which symbol is used for comments?",
+            "answer": "#"
+        },
+        {
+            "question": "Which function displays output?",
+            "answer": "print"
+        }
+    ],
+    "Cybersecurity": [
+        {
+            "question": "What is phishing?",
+            "answer": "Online fraud using fake messages"
+        },
+        {
+            "question": "What is malware?",
+            "answer": "Malicious software"
+        },
+        {
+            "question": "What does DNS stand for?",
+            "answer": "Domain Name System"
+        },
+        {
+            "question": "What does HTTPS provide?",
+            "answer": "Secure communication"
+        },
+        {
+            "question": "What is a firewall?",
+            "answer": "Network security system"
+        }
+    ]
+}

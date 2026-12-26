@@ -27,8 +27,6 @@ It allows users to select different quiz decks, answer questions, view their sco
 - `models.py` - Question, Deck, and QuizSession classes.
 - `storage.py` - Saves and loads quiz progress.
 - `decks.json` - Stores quiz questions and answers.
-- `progress.json` - Stores user quiz history and statistics.
-
 ## How to Run
 1. Install Python 3.
 2. Download or clone this project.
